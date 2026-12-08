@@ -6,8 +6,10 @@ description: Intuition for the BvM theorem, and why credible intervals become co
 related_posts: false
 ---
 
-![Hazy Paris on the day of the exam](/assets/img/bvm/exam_day.jpg)
-_Hazy Paris on the day of the exam_
+<figure class="text-center">
+  <img src="/assets/img/bvm/exam_day.jpg" alt="Hazy Paris on the day of the exam" class="img-fluid rounded">
+  <figcaption class="caption">Hazy Paris on the day of the exam</figcaption>
+</figure>
 
 This semester I had the opportunity to attend a course on Bayesian asymptotics given by [Judith Rousseau] as part of the [IASD master's program]. The class was a true pleasure (although fast-paced and condensed), and it peaked with a celebrated theorem known as the Bernstein–von Mises (BvM) theorem, for which I will try to give some intuition and present important results in the following posts.
 
@@ -31,8 +33,10 @@ $$
 
 In the figures, we simulate from a Poisson model with $$\theta_0 = 2$$ and a Gamma$$(2, 1)$$ prior.
 
-![Posterior of the rescaled parameter against its Gaussian limit](/assets/img/bvm/fig1_densities.gif)
-_Posterior density of $$\sqrt{n}(\theta - \hat\theta_n)$$ as one simulated dataset grows, against its BvM normal limit._
+<figure class="text-center">
+  <img src="/assets/img/bvm/fig1_densities.gif" alt="Posterior of the rescaled parameter against its Gaussian limit" class="img-fluid rounded">
+  <figcaption class="caption">Posterior density of \(\sqrt{n}(\theta - \hat\theta_n)\) as one simulated dataset grows, against its BvM normal limit.</figcaption>
+</figure>
 
 This theorem is reassuring for several reasons:
 
@@ -135,8 +139,10 @@ In the frequentist view, the parameter $$\theta$$ is fixed, and the randomness c
 
 The frequentist approach is interested in giving guarantees on the accuracy of the repeated procedures. In this case, assume each time nature/the environment provides us some $$\theta_j$$ and data points from the corresponding distribution, then each time the statistician computes the confidence interval $$C_j$$, as in the following (source: [Larry Wasserman's notes](https://www.stat.cmu.edu/~larry/=sml/Bayes.pdf)).
 
-![Confidence intervals over repeated experiments](/assets/img/bvm/fig7_repeated_intervals.gif)
-_100 repeated experiments, each with its own parameter $$\theta_j$$ and $$n = 20$$ observations from $$\mathcal N(\theta_j, 1)$$. Each bar is the 95% confidence interval._
+<figure class="text-center">
+  <img src="/assets/img/bvm/fig7_repeated_intervals.gif" alt="Confidence intervals over repeated experiments" class="img-fluid rounded">
+  <figcaption class="caption">100 repeated experiments, each with its own parameter \(\theta_j\) and \(n = 20\) observations from \(\mathcal N(\theta_j, 1)\). Each bar is the 95% confidence interval.</figcaption>
+</figure>
 
 Hence, by the strong law of large numbers
 
@@ -164,8 +170,10 @@ $$
 P_{\theta_0}\big(\theta_0 \in C_\alpha(X^{(n)})\big) = P_{\theta_0}\big(q_{1,\alpha}(X^{(n)}) \le \theta_0 \le q_{2,\alpha}(X^{(n)})\big) = 1 - \alpha + o(1).
 $$
 
-![Coverage of the credible interval and of the Wald interval as n grows](/assets/img/bvm/fig3_coverage.png)
-_Frequentist coverage of the 95% credible interval and of the 95% Wald confidence interval, in the Poisson example. Both approach 0.95._
+<figure class="text-center">
+  <img src="/assets/img/bvm/fig3_coverage.png" alt="Coverage of the credible interval and of the Wald interval as n grows" class="img-fluid rounded">
+  <figcaption class="caption">Frequentist coverage of the 95% credible interval and of the 95% Wald confidence interval, in the Poisson example. Both approach 0.95.</figcaption>
+</figure>
 
 <details markdown="1">
 <summary><b>Proof</b></summary>
