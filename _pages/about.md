@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: 'Hi! I am a master student at <a href="https://www.masteriasd.eu/en/">M2 IASD</a>, interested in Mathematics, of ML and statistics'
+subtitle: 'Hi! I am a master student at <a href="https://www.masteriasd.eu/en/">M2 IASD</a>, interested in Mathematics of ML and statistics'
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
