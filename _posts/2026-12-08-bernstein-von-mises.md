@@ -78,7 +78,7 @@ $$
 
 LAN says that, close to $$\theta_0$$, the log-likelihood behaves like this toy example, up to an $$o_{P_{\theta_0}}(1)$$ term. Now for the idea of the proof.
 
-<details markdown="1">
+<details markdown="1" open>
 <summary><b>Idea of proof</b></summary>
 
 Let $$L_n(\theta) = e^{\ell_n(\theta)}$$ be the likelihood. Dividing numerator and denominator by $$L_n(\theta_0)$$, which does not depend on $$\theta$$, the posterior density of $$\theta$$ is
@@ -175,7 +175,7 @@ $$
   <figcaption class="caption">Frequentist coverage of the 95% credible interval and of the 95% Wald confidence interval, in the Poisson example. Both approach 0.95.</figcaption>
 </figure>
 
-<details markdown="1">
+<details markdown="1" open>
 <summary><b>Proof</b></summary>
 
 **1. Rescale.** For proving this, let's note $$q_{1,\alpha}, q_{2,\alpha}$$ the posterior quantiles such that
